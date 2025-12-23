@@ -1,0 +1,5 @@
+{
+  "name": "Binance Command Center & AI Trader",
+  "description": "A high-performance trading dashboard for BTC management, featuring AI-driven market analysis, real-time order simulation, and transaction logging.",
+  "requestFramePermissions": []
+}
